@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+      integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+      crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Lobster+Two:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <title>Wine Shop</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm p-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <a class="navbar-brand lobster-regular" href="index.html">
+          <span class="text-danger h4">WINE</span>
+          <span class="text-danger h4">SHOP</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-toggle="collapse"
+          data-target="#navbar-toggler" aria-controls="navbar-toggler"
+          aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-toggler">
+          <ul class="navbar-nav ml-lg-auto text-center">
+            <li class="nav-item"><a class="nav-link btn btn-outline-danger rounded-pill px-4" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link btn btn-outline-danger rounded-pill px-4" href="#categories">Categories</a></li>
+            <li class="nav-item"><a class="nav-link btn btn-outline-danger rounded-pill px-4" href="#collection">Shop</a></li>
+            <li class="nav-item"><a class="nav-link btn btn-outline-danger rounded-pill px-4" href="#">Service</a></li>
+            <li class="nav-item"><a class="nav-link btn btn-outline-danger rounded-pill px-4" href="#">Special Offers</a></li>
+          </ul>
+          <div class="navbar-nav align-items-center flex-row">
+            <a class="nav-link text-danger" href="#" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4z"/>
+              </svg>
+            </a>
+            <a class="nav-link text-danger" href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a class="nav-link text-danger" href="#" aria-label="YouTube">
+              <svg width="22" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#heroCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#heroCarousel" data-slide-to="1"></li>
+        <li data-target="#heroCarousel" data-slide-to="2"></li>
+      </ol>
+      <div class="carousel-inner">
+        
+        <div class="carousel-item active">
+          <img src="https://img.magnific.com/free-photo/side-view-jug-with-red-wine-grape-dark-horizontal_176474-4227.jpg?semt=ais_hybrid&w=740&q=80"
+            class="d-block w-100 hero-image" alt="Wine decanter and glass beside red grapes">
+        </div>
+        <div class="carousel-item">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt0otMvegj-Np1Zd8SFtF1lWvESxWr_4Uz8KUUyLOtJIs5862nmPlJbGk&s"
+            class="d-block w-100 hero-image" alt="Red wine in a glass">
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.lifestyleasia.com/wp-content/uploads/sites/7/2021/12/23131218/254071038_172255358454279_4468890294988698035_n-448x560.jpg"
+            class="d-block w-100 hero-image" alt="Wine bottle and glass">
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#heroCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="carousel-control-next" href="#heroCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+
+    <section class="container-fluid py-5 cate-bg" id="categories">
+      <div class="row text-center pt-3">
+        <div class="col-lg m-auto">
+          <h1 class="text-white">Categories of the Month</h1>
+          <p class="text-white">Explore our hand-picked collection of wines for every occasion.</p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-6 col-md-3 p-4 mt-3 text-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM-YUHwdFsBzmc0xDcLDrKLeUb6YfFQ2mbo_hVKZRRyw&s=10"
+            class="category-thumbnail rounded-circle border" alt="Wine 1">
+          <h5 class="text-center mt-3 mb-3 text-white">Wine 1</h5>
+          <a class="btn btn-danger rounded-pill" href="#collection">Go Shop</a>
+        </div>
+        <div class="col-6 col-md-3 p-4 mt-3 text-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJwUiYT-9-MT1IkHs08weJkbfcKGfMgOOuPBomNCRi9Q&s=10"
+            class="category-thumbnail rounded-circle border" alt="Wine 2">
+          <h5 class="text-center mt-3 mb-3 text-white">Wine 2</h5>
+          <a class="btn btn-danger rounded-pill" href="#collection">Go Shop</a>
+        </div>
+        <div class="col-6 col-md-3 p-4 mt-3 text-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3amK9WdDUwWrpHq_6RMh-yYztZeZufqOqN4GohqssBA&s=10"
+            class="category-thumbnail rounded-circle border" alt="Wine 3">
+          <h5 class="text-center mt-3 mb-3 text-white">Wine 3</h5>
+          <a class="btn btn-danger rounded-pill" href="#collection">Go Shop</a>
+        </div>
+        <div class="col-6 col-md-3 p-4 mt-3 text-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUtG7gctSwcTCurLsBAIxVargXG9qlal6-ATeB7M-sQ&s=10"
+            class="category-thumbnail rounded-circle border" alt="Wine 4">
+          <h5 class="text-center mt-3 mb-3 text-white">Wine 4</h5>
+          <a class="btn btn-danger rounded-pill" href="#collection">Go Shop</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 background" id="collection">
+      <div class="container">
+        <nav>
+          <div class="nav nav-tabs wine-tab mb-4 justify-content-end" id="collection-tabs" role="tablist">
+            <a class="nav-item nav-link active" id="latest-tab" data-toggle="tab"
+              href="#latest" role="tab" aria-controls="latest" aria-selected="true">Latest</a>
+            <a class="nav-item nav-link" id="popular-tab" data-toggle="tab"
+              href="#popular" role="tab" aria-controls="popular" aria-selected="false">Popular</a>
+          </div>
+        </nav>
+
+        <div class="tab-content" id="collection-tab-content">
+          <div class="tab-pane fade show active" id="latest" role="tabpanel" aria-labelledby="latest-tab">
+            <div class="row">
+              <div class="col-sm-6 col-lg-3 mb-4">
+                <div class="card bg-dark text-white h-100">
+                  <img class="card-img-top wine-card-image"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNm1fvBxqRNv9iDVo6yadwh3gynZJ85hRBmmXM-rZZdQ&s=10"
+                    alt="Cline red wine bottle">
+                  <div class="card-body text-center">
+                    <h6 class="text-danger">$50.00</h6>
+                    <h4 class="card-title">Cline</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-3 mb-4">
+                <div class="card bg-dark text-white h-100">
+                  <img class="card-img-top wine-card-image"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt0otMvegj-Np1Zd8SFtF1lWvESxWr_4Uz8KUUyLOtJIs5862nmPlJbGk&s"
+                    alt="Red wine bottle">
+                  <div class="card-body text-center">
+                    <h6 class="text-danger">$80.00</h6>
+                    <h4 class="card-title">Red Wine</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-3 mb-4">
+                <div class="card bg-dark text-white h-100">
+                  <img class="card-img-top wine-card-image"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNHgBcUEIGPBXcqUzZTPMMxcGesa5Oj-ysUC3ajulaoQ&s=10"
+                    alt="Reserve red wine bottle">
+                  <div class="card-body text-center">
+                    <h6 class="text-danger">$80.00</h6>
+                    <h4 class="card-title">Reserve</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-3 mb-4">
+                <div class="card bg-dark text-white h-100">
+                  <img class="card-img-top wine-card-image"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4mkLIeCd1VmVBbvZaGZYiH99SyxgRlqp1lvk9XGavBg&s=10"
+                    alt="Vintage wine bottle">
+                  <div class="card-body text-center">
+                    <h6 class="text-danger">$80.00</h6>
+                    <h4 class="card-title">Vintage</h4>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="popular" role="tabpanel" aria-labelledby="popular-tab">
+            <div id="popularCarousel" class="carousel slide" data-interval="false">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row justify-content-center">
+                    <div class="col-sm-6 col-lg-3 mb-4">
+                      <div class="card bg-dark text-white h-100">
+                        <img class="card-img-top wine-card-image"
+                          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQusO8tLPGgXZesw_g3BFn1Xs3vL_lCtq1YSs2JsWWA&s=10"
+                          alt="Popular wine bottle">
+                        <div class="card-body text-center">
+                          <h6 class="text-danger">$120.00</h6>
+                          <h4 class="card-title">Event Selection</h4>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 mb-4">
+                      <div class="card bg-dark text-white h-100">
+                        <img class="card-img-top wine-card-image"
+                          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNHgBcUEIGPBXcqUzZTPMMxcGesa5Oj-ysUC3ajulaoQ&s=10"
+                          alt="Reserve red wine bottle">
+                        <div class="card-body text-center">
+                          <h6 class="text-danger">$80.00</h6>
+                          <h4 class="card-title">Reserve</h4>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 mb-4">
+                      <div class="card bg-dark text-white h-100">
+                        <img class="card-img-top wine-card-image"
+                          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4mkLIeCd1VmVBbvZaGZYiH99SyxgRlqp1lvk9XGavBg&s=10"
+                          alt="Vintage wine bottle">
+                        <div class="card-body text-center">
+                          <h6 class="text-danger">$80.00</h6>
+                          <h4 class="card-title">Vintage</h4>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row justify-content-center">
+                    <div class="col-sm-6 col-lg-3 mb-4">
+                      <div class="card bg-dark text-white h-100">
+                        <img class="card-img-top wine-card-image"
+                          src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                          alt="Red wine bottle and glass">
+                        <div class="card-body text-center">
+                          <h6 class="text-danger">$95.00</h6>
+                          <h4 class="card-title">Cabernet</h4>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 mb-4">
+                      <div class="card bg-dark text-white h-100">
+                        <img class="card-img-top wine-card-image"
+                          src="https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                          alt="Wine glasses set for tasting">
+                        <div class="card-body text-center">
+                          <h6 class="text-danger">$75.00</h6>
+                          <h4 class="card-title">Merlot</h4>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 mb-4">
+                      <div class="card bg-dark text-white h-100">
+                        <img class="card-img-top wine-card-image"
+                          src="https://images.unsplash.com/photo-1516594798947-e65505dbb29d?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                          alt="Red wine served at a table">
+                        <div class="card-body text-center">
+                          <h6 class="text-danger">$110.00</h6>
+                          <h4 class="card-title">Pinot Noir</h4>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 mb-4">
+                      <div class="card bg-dark text-white h-100">
+                        <img class="card-img-top wine-card-image"
+                          src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                          alt="Wine bottle and glass">
+                        <div class="card-body text-center">
+                          <h6 class="text-danger">$90.00</h6>
+                          <h4 class="card-title">Sangiovese</h4>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <a class="carousel-control-prev" href="#popularCarousel" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Previous popular wines</span>
+              </a>
+              <a class="carousel-control-next" href="#popularCarousel" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Next popular wines</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="container-fluid background py-5" id="special-offers">
+      <div class="container">
+        <h2 class="text-center text-white mb-4">Today's Offers</h2>
+        <div class="row justify-content-center">
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <div class="card offer-card bg-dark text-white h-100">
+              <img class="card-img-top offer-card-image"
+                src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Special wine offer">
+              <div class="card-img-overlay d-flex align-items-start">
+                <span class="badge badge-danger p-2">20% off</span>
+              </div>
+              <div class="card-body text-center">
+                <h4 class="card-title">Special Selection</h4>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <div class="card offer-card bg-dark text-white h-100">
+              <img class="card-img-top offer-card-image"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9sMFJJiDKnPLxFK4iIx32f8yC0prBsAvZ1YSm0EFizA&s"
+                alt="Wine tasting offer">
+              <div class="card-img-overlay d-flex align-items-start">
+                <span class="badge badge-danger p-2">20% off</span>
+              </div>
+              <div class="card-body text-center">
+                <h4 class="card-title">Event Tasting</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+      integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+      crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"
+      integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+      crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+      integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+      crossorigin="anonymous"></script>
+  </body>
+</html>
